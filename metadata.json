@@ -1,0 +1,7 @@
+{
+  "name": "Gemini AI Media Analyzer",
+  "description": "An AI assistant to analyze images and videos, explain complex engineering concepts, and convert text to speech using the Gemini API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
